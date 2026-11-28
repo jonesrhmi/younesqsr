@@ -1,0 +1,73 @@
+@font-face {
+  font-family: 'Archivo Black';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(8ff600f50c.woff2) format('woff2');
+  unicode-range: U+2e, U+6f, U+72;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(8e2cdcb9a4.woff2) format('woff2');
+  unicode-range: U+2e, U+6f, U+72;
+}
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(e5c46189e4.woff2) format('woff2');
+  unicode-range: U+2e, U+6f, U+72;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(9b375f99f8.woff2) format('woff2');
+  unicode-range: U+2e, U+6f, U+72;
+}
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(a3898f0c1c.woff2) format('woff2');
+  unicode-range: U+2e, U+6f, U+72;
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(bf840fe6c7.woff2) format('woff2');
+  unicode-range: U+2e, U+6f, U+72;
+}
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(f56310d8e0.woff2) format('woff2');
+  unicode-range: U+2e, U+6f, U+72;
+}
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(643b057a0b.woff2) format('woff2');
+  unicode-range: U+2e, U+6f, U+72;
+}
+@font-face {
+  font-family: 'Young Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(899501f43a.woff2) format('woff2');
+  unicode-range: U+2e, U+6f, U+72;
+}
